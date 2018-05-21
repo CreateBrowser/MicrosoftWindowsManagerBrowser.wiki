@@ -7,6 +7,6 @@
 
 # Microsoft Windows Manager Browser
 
-[Go](https://create-browser.github.io/MicrosoftWindowsManagerBrowser/app.manifest/publish.htm)
+# [MicrosoftWindowsManagerBrowser Go](https://createbrowser.github.io/MicrosoftWindowsManagerBrowser/app.manifest/publish.htm)
 
-![web](https://create-browser.github.io/MicrosoftWindowsManagerBrowser/web.PNG)
+![web PNG](https://raw.githubusercontent.com/CreateBrowser/MicrosoftWindowsManagerBrowser/master/web.PNG)
